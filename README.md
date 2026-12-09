@@ -41,3 +41,9 @@ docker run -d --name my-php-container -p 8090:80 my-php-image
 ## Pendiente
 
 - La base de datos MySQL: la página Libros todavía no funciona.
+
+## Base de datos
+
+```dockerfile
+FROM mysql:8.4
+COPY biblioteca.sql /docker-entrypoint-initdb.d/   
